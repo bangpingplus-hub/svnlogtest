@@ -1,0 +1,2 @@
+# svnlogtest
+test project
